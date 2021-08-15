@@ -62,5 +62,5 @@ git add -A
 git commit -m "commit message goes here"
 
 # As you re-wrote the git history, we need to force push to update the remote branch
-git push —force origin new-cores/tgbdual
+git push --force origin feature/name-of-your-feature
 ```
