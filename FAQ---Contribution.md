@@ -49,8 +49,17 @@ git merge upstream/develop
 Pull requests to the Provenance project should contain all changes in a single commit to keep the git history clean. In order to do so, squash all changes of your feature branch into one commit:
 
 ```shell
-git checkout -b feature/name-of-your-feature-squashed
-TODO https://stackoverflow.com/questions/25356810/git-how-to-squash-all-commits-on-branch
+# Checkout your feature branch
+git checkout -b feature/name-of-your-feature
+
+# Do a soft reset of your changes to develop
+git reset --soft develop
+
+# Add all of the changes in your git repo directory, to the new commit that is going to be created
+git add -A
+
+# Commit the same with a message
+git commit -m "commit message goes here"
 
 # As you re-wrote the git history, we need to force push to update the remote branch
 git push —force origin new-cores/tgbdual
